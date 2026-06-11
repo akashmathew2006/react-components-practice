@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-component-practice/static/css/main.4eb0f107.css",
+    "main.js": "/react-component-practice/static/js/main.2e740353.js",
+    "index.html": "/react-component-practice/index.html",
+    "main.4eb0f107.css.map": "/react-component-practice/static/css/main.4eb0f107.css.map",
+    "main.2e740353.js.map": "/react-component-practice/static/js/main.2e740353.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4eb0f107.css",
+    "static/js/main.2e740353.js"
+  ]
+}
