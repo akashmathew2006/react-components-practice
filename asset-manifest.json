@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/react-component-practice/static/css/main.4eb0f107.css",
-    "main.js": "/react-component-practice/static/js/main.2e740353.js",
-    "index.html": "/react-component-practice/index.html",
-    "main.4eb0f107.css.map": "/react-component-practice/static/css/main.4eb0f107.css.map",
-    "main.2e740353.js.map": "/react-component-practice/static/js/main.2e740353.js.map"
+    "main.css": "/react-components-practice/static/css/main.4eb0f107.css",
+    "main.js": "/react-components-practice/static/js/main.2e740353.js",
+    "index.html": "/react-components-practice/index.html",
+    "main.4eb0f107.css.map": "/react-components-practice/static/css/main.4eb0f107.css.map",
+    "main.2e740353.js.map": "/react-components-practice/static/js/main.2e740353.js.map"
   },
   "entrypoints": [
     "static/css/main.4eb0f107.css",
